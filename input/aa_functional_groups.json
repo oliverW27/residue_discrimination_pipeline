@@ -1,0 +1,49 @@
+{
+  "_about": "Amino-acid functional classes for find_residues.py --functional. Each entry under 'groups' needs a 'residues' string of one-letter codes; groups may overlap, and every group is tested independently. DNA-base 'reader' classes reflect the dominant side-chain/base hydrogen-bonding preferences seen in surveys of protein-DNA complexes (e.g. Luscombe et al. 2001, Nucleic Acids Res 29:2860). They are tendencies, not rules - edit freely.",
+  "groups": {
+    "acidic": {
+      "residues": "DE",
+      "description": "Negatively charged at physiological pH (Asp, Glu)."
+    },
+    "basic": {
+      "residues": "KRH",
+      "description": "Positively charged or ionisable side chains (Lys, Arg, His)."
+    },
+    "guanine_readers": {
+      "residues": "RKQH",
+      "description": "Major-groove guanine readers. Arg makes bidentate H-bonds to G O6/N7 (the single most common specific base contact); Lys donates to O6/N7; His donates to N7."
+    },
+    "cytosine_readers": {
+      "residues": "DE",
+      "description": "Cytosine readers. Asp/Glu carboxylates accept an H-bond from the cytosine exocyclic N4 amine in the major groove. Currently identical to 'acidic'; kept separate so it can be broadened (e.g. add S, T, N, Q as weaker acceptors) without changing the charge class."
+    },
+    "adenine_readers": {
+      "residues": "NQ",
+      "description": "Asn/Gln make bidentate H-bonds to adenine N6/N7."
+    },
+    "phosphate_backbone_contacts": {
+      "residues": "RKSTNQHY",
+      "description": "Side chains frequently contacting the DNA sugar-phosphate backbone (non-sequence-specific binding)."
+    },
+    "polar_uncharged": {
+      "residues": "STNQ",
+      "description": "Polar, uncharged side chains."
+    },
+    "hydrophobic_aliphatic": {
+      "residues": "AVLIM",
+      "description": "Aliphatic hydrophobic side chains."
+    },
+    "aromatic": {
+      "residues": "FWY",
+      "description": "Aromatic side chains (can intercalate or stack on bases)."
+    },
+    "tiny": {
+      "residues": "GAS",
+      "description": "Very small side chains."
+    },
+    "helix_breakers": {
+      "residues": "GP",
+      "description": "Conformationally special residues (Gly flexibility, Pro rigidity)."
+    }
+  }
+}

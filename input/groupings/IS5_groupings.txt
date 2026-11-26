@@ -1,0 +1,16 @@
+IS5	Group_A
+IS402	Group_A
+IS1301	Group_A
+IS1384	Group_A
+IS1480a	Group_A
+ISBcen20	Group_A
+ISPa16	Group_A
+ISPa41	Group_A
+ISPpu18	Group_A
+ISPre2	Group_A
+ISPrst3	Group_A
+ISPsp1	Group_A
+ISThi1	Group_A
+IS1515  Group_B
+ISSpn7  Group_B
+ISAba27  Group_B

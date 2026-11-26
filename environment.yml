@@ -1,0 +1,12 @@
+# conda env create -f environment.yml && conda activate residisco
+name: residisco
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - biopython=1.87
+  - numpy=2.4
+  - matplotlib=3.10
+  - mafft=7.505
+  - iqtree>=2.0

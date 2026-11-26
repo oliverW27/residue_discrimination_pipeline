@@ -1,0 +1,13 @@
+IS1397	Group_A
+ISSpn11	Group_B
+ISBce14	Group_B
+ISBce19	Group_B
+ISBth8	Group_B
+ISBth10	Group_B
+ISLmo1	Group_B
+ISSau2	Group_B
+ISSau4	Group_B
+ISSpn4	Group_B
+ISSth1b	Group_B
+ISEnfa3	Group_A
+ISKpn1	Group_A

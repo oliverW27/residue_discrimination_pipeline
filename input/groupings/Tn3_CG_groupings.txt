@@ -1,0 +1,15 @@
+Tn3 Group_A
+Tn1000  Group_A
+Tn4661  Group_A
+Tn5563a  Group_A
+Tn4401a Group_B
+Tn3000 Group_B
+Tn551   Group_B
+Tn4662a Group_B
+TnEc1   Group_B
+TnAs2   Group_B
+TnpCTXM9   Group_B
+Tn6025  Group_B
+Tn5393c   Group_B
+Tn5403   Group_B
+IS1071  Group_B
