@@ -1,8 +1,8 @@
 # resiDisco
 
 Finds transposase residues and motifs that separate two groups of IS elements
-(e.g. elements that target GC-rich palindromes vs. those that don't). It then
-checks whether those differences could just be shared ancestry.
+based on target site preferences. It then
+checks whether those differences could just be due to shared ancestry.
 
 ## Setup
 
@@ -29,7 +29,7 @@ input/
 └── groupings/<NAME>_groupings.txt  which elements are in which preference group
 ```
 
-**Groupings file:** one element per line, `NAME GROUP` (tab or spaces).
+**Groupings file:** one element per line, in the format `NAME GROUP`. For example:
 
 ```
 IS1397	Group_A
@@ -38,8 +38,6 @@ IS150	Group_B
 ```
 
 Only elements listed here are analysed; everything else in the FASTA files is ignored.
-Names have to match the FASTA IDs exactly, apart from a `_transposase` suffix
-(`IS3_transposase` in the FASTA = `IS3` in the groupings file).
 
 ## Steps
 
@@ -82,17 +80,10 @@ isn't evidence of shared function per se. `check_ancestry.py` tests this in two 
    membership on it.
    - **1 = Group A is a single branch:** ancestry and function can't be separated.
    - **2 or more = Group A is spread over separate branches:** residues shared
-     across them must have arisen (or been lost) more than once, which suggests function.
+     across them must have arisen (or been lost) more than once, which may suggest the residue is contributing functionally.
 2. **Is the real grouping unusual?** Every other way of choosing the same number
    of Group A elements is scored with the `find_residues` and `find_motifs`
    rules (default thresholds). This gives the number of hits expected for a
    grouping this closely related (a straight-line fit, shown dashed in the
    figure). It is also compared with groupings that are just as spread over the
    tree. Above 500 possible groupings, a random 500 are used.
-
-
-**Caveats:**
-- **Small groups:** with 6–9 elements there are few alternative groupings, so the test has little power.
-- **Uncertain trees:** at low identity the deeper branches are shaky, so check the UFBoot values
-  on the branches that split Group A up before reading much into "spread over separate branches".
-
