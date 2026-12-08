@@ -1,0 +1,10 @@
+IS630	Group_A
+IS630-Spn1	Group_B
+ISAeme16	Group_A
+ISAhy2	Group_A
+ISEc33	Group_A
+ISEc40	Group_B
+ISSpn2	Group_B
+ISSpu2	Group_A
+ISSsu3	Group_B
+ISVa15	Group_B

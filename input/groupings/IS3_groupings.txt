@@ -1,3 +1,4 @@
+ISEnfa3	Group_A
 IS1397	Group_A
 ISSpn11	Group_B
 ISBce14	Group_B
@@ -9,5 +10,4 @@ ISSau2	Group_B
 ISSau4	Group_B
 ISSpn4	Group_B
 ISSth1b	Group_B
-ISEnfa3	Group_A
 ISKpn1	Group_A
